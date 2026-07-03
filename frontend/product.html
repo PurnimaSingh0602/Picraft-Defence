@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-page-title>Picraft — Platform details</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <nav class="navbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="../assets/logo.png" alt="Picraft logo">
+      </span>
+      <span class="brand-name">Picraft</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#defence" class="active">All Products</a>
+      <a href="index.html#capability">About Us</a>
+      <a href="index.html#contact" data-open-contact>Contact Us</a>
+    </div>
+    <div class="nav-actions">
+      <button class="nav-contact" type="button" data-open-contact>Contact</button>
+    </div>
+  </nav>
+
+  <main id="top" class="product-page">
+    <a class="back-link" href="index.html#defence">← Back to fleet</a>
+
+    <div data-product-root>
+      <section class="product-hero">
+        <p class="kicker">Loading platform…</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <span>PICRAFT®</span>
+    <span>Advanced aerospace systems.</span>
+    <span>© 2026 Picraft</span>
+  </footer>
+
+  <div class="modal-overlay" data-contact-modal hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+      <button type="button" class="modal-close" data-close-contact aria-label="Close contact form">✕</button>
+      <p class="kicker">Mission enquiry</p>
+      <h3 id="contact-modal-title">Let's talk systems.</h3>
+      <p class="modal-sub" data-platform-line>Tell us about your requirement and we'll get back within one business day.</p>
+
+      <form data-contact-form>
+        <div class="form-row">
+          <label><span>Full name</span><input type="text" name="name" required placeholder="Jane Doe"></label>
+          <label><span>Organisation</span><input type="text" name="org" placeholder="Optional"></label>
+        </div>
+        <div class="form-row">
+          <label><span>Email</span><input type="email" name="email" required placeholder="you@organisation.com"></label>
+          <label><span>Phone</span><input type="tel" name="phone" placeholder="Optional"></label>
+        </div>
+        <label class="full">
+          <span>Platform of interest</span>
+          <select name="platform">
+            <option value="General enquiry">General enquiry</option>
+            <option value="SKYHAWK-X">SKYHAWK-X</option>
+            <option value="RAVEN MK-II">RAVEN MK-II</option>
+            <option value="PHANTOM ISR">PHANTOM ISR</option>
+            <option value="SENTINEL VTOL">SENTINEL VTOL</option>
+            <option value="ORBITER-S">ORBITER-S</option>
+            <option value="STRIKE-EYE">STRIKE-EYE</option>
+          </select>
+        </label>
+        <label class="full">
+          <span>Message</span>
+          <textarea name="message" rows="4" placeholder="Tell us about your mission requirement..." required></textarea>
+        </label>
+        <div class="form-foot">
+          <p class="form-note">Submitting opens your email client with this enquiry pre-filled to <b>hello@picraft.in</b>.</p>
+          <button type="submit" class="solid-btn">Send enquiry ↗</button>
+        </div>
+      </form>
+
+      <p class="modal-success" data-form-success hidden>Thanks — your email client should now be open with the enquiry ready to send.</p>
+    </div>
+  </div>
+
+  <script src="../js/products-data.js"></script>
+  <script src="../js/product-page.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>

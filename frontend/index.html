@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Picraft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <nav class="navbar">
+  <a class="brand" href="#top">
+   <span class="brand-mark" aria-hidden="true">
+  <img src="../assets/logo.png" alt="Picraft logo">
+</span>
+    </span>
+    <span class="brand-name"></span>
+  </a>
+  <div class="nav-links">
+    <a href="#top" class="active">Home</a>
+    <a href="#defence">All Products</a>
+    <a href="#capability">About Us</a>
+    <a href="#contact" data-open-contact>Contact Us</a>
+  </div>
+  <div class="nav-actions">
+    <button class="icon-btn" type="button" aria-label="Account">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <button class="icon-btn" type="button" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/>
+        <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <button class="icon-btn" type="button" aria-label="Cart">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3 4h2l2.4 12.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L21 8H6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="9" cy="20" r="1.4" fill="currentColor"/>
+        <circle cx="18" cy="20" r="1.4" fill="currentColor"/>
+      </svg>
+    </button>
+  </div>
+</nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker">Picraft / Advanced Systems Division</p>
+        <h1>ENGINEERING<br><span>AUTONOMY.</span></h1>
+        <p class="hero-text">Picraft develops autonomous aerial systems, intelligent robotics and mission-focused engineering solutions for complex operational environments.</p>
+        <div class="hero-actions">
+          <a class="solid-btn" href="#defence">Explore fleet ↓</a>
+          <button class="text-btn" type="button" data-open-contact>Talk to engineering →</button>
+        </div>
+      </div>
+
+      <div class="hero-technical" aria-label="Autonomous flight system diagram">
+        <div class="radar">
+          <div class="radar-ring ring-one"></div>
+          <div class="radar-ring ring-two"></div>
+          <div class="radar-ring ring-three"></div>
+          <div class="radar-sweep"></div>
+          <div class="radar-line horizontal"></div>
+          <div class="radar-line vertical"></div>
+          <svg class="hero-drone-svg" viewBox="0 0 200 200" aria-hidden="true">
+            <g class="drone-draw" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="20" y1="100" x2="180" y2="100"/>
+              <path d="M70 100 L92 78 L108 78 L130 100 L108 122 L92 122 Z"/>
+              <path d="M55 100 L70 92 L70 108 Z" fill="currentColor" stroke="none" opacity=".5"/>
+              <circle cx="100" cy="100" r="5" fill="currentColor" stroke="none"/>
+              <line x1="78" y1="86" x2="60" y2="64"/>
+              <line x1="122" y1="86" x2="140" y2="64"/>
+              <line x1="78" y1="114" x2="60" y2="136"/>
+              <line x1="122" y1="114" x2="140" y2="136"/>
+              <circle class="rotor" cx="60" cy="64" r="11"/>
+              <circle class="rotor" cx="140" cy="64" r="11"/>
+              <circle class="rotor" cx="60" cy="136" r="11"/>
+              <circle class="rotor" cx="140" cy="136" r="11"/>
+            </g>
+          </svg>
+          <div class="blip blip-a"></div>
+          <div class="blip blip-b"></div>
+        </div>
+        <div class="tech-note note-a"><span class="note-dot"></span>Mission<br>ready</div>
+        <div class="tech-note note-b"><span class="note-dot"></span>AI<br>assisted</div>
+        <div class="tech-note note-c"><span class="note-dot"></span>Built in<br>India</div>
+        <p class="platform-label">Platform<br>Autonomous flight system<br>Picraft aerospace</p>
+      </div>
+    </section>
+
+    <section class="statement"><p>Built for the missions that demand <span>precision, persistence and control.</span></p></section>
+
+    <section class="fleet-section" id="defence">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Defence fleet</p>
+          <h2>Defence</h2>
+        </div>
+        <p class="section-copy">A developing fleet of autonomous aerial systems engineered for surveillance, reconnaissance and operational support.</p>
+      </div>
+
+      <div class="fleet-grid">
+
+        <article class="drone-card" data-drone="skyhawk">
+          <div class="card-top"><small class="status">IN DEVELOPMENT</small></div>
+          <p class="role">Strategic ISR</p>
+          <h3>SKYHAWK&#8209;X</h3>
+          <div class="drone-art">
+            <svg viewBox="0 0 220 130" class="drone-svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                <path class="silhouette" d="M30 65 L70 60 L150 38 L196 50 L196 56 L150 50 L92 62 L150 78 L196 62 L196 68 L150 62 L70 70 Z"/>
+                <path class="silhouette" d="M95 60 L105 26 L113 26 L120 60 Z"/>
+                <path class="silhouette" d="M30 65 L20 58 L20 72 Z"/>
+                <line class="dim" x1="20" y1="92" x2="196" y2="92"/>
+                <line class="dim" x1="20" y1="86" x2="20" y2="98"/>
+                <line class="dim" x1="196" y1="86" x2="196" y2="98"/>
+              </g>
+            </svg>
+            <span class="dim-label">6.1 m span</span>
+          </div>
+          <div class="card-stats">
+            <span>24 HRS<small>ENDURANCE</small></span>
+            <span>300 KM<small>RADIUS</small></span>
+            <span>EO / IR<small>SENSORS</small></span>
+          </div>
+          <div class="card-actions">
+            <a class="know-more-btn" href="product.html?id=skyhawk-x">Know more <i>→</i></a>
+            
+          </div>
+        </article>
+
+        <article class="drone-card" data-drone="raven">
+          <div class="card-top"><small class="status">IN DEVELOPMENT</small></div>
+          <p class="role">Tactical surveillance</p>
+          <h3>RAVEN&nbsp;MK&#8209;II</h3>
+          <div class="drone-art">
+            <svg viewBox="0 0 220 130" class="drone-svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                <line class="silhouette" x1="40" y1="65" x2="180" y2="65"/>
+                <line class="silhouette" x1="110" y1="35" x2="110" y2="95"/>
+                <path class="silhouette" d="M104 65 L116 57 L128 65 L116 73 Z"/>
+                <circle class="rotor" cx="45" cy="40" r="13"/>
+                <circle class="rotor" cx="175" cy="40" r="13"/>
+                <circle class="rotor" cx="45" cy="90" r="13"/>
+                <circle class="rotor" cx="175" cy="90" r="13"/>
+                <line class="silhouette" x1="45" y1="40" x2="40" y2="65"/>
+                <line class="silhouette" x1="175" y1="40" x2="180" y2="65"/>
+                <line class="silhouette" x1="45" y1="90" x2="40" y2="65"/>
+                <line class="silhouette" x1="175" y1="90" x2="180" y2="65"/>
+              </g>
+            </svg>
+            <span class="dim-label">quad rotor</span>
+          </div>
+          <div class="card-stats">
+            <span>18 HRS<small>ENDURANCE</small></span>
+            <span>250 KM<small>RADIUS</small></span>
+            <span>SAR<small>RADAR</small></span>
+          </div>
+          <div class="card-actions">
+            <a class="know-more-btn" href="product.html?id=raven-mk-ii">Know more <i>→</i></a>
+           
+          </div>
+        </article>
+
+        <article class="drone-card" data-drone="phantom">
+          <div class="card-top"><small class="status">IN DEVELOPMENT</small></div>
+          <p class="role">Long-range ISR</p>
+          <h3>PHANTOM&nbsp;ISR</h3>
+          <div class="drone-art">
+            <svg viewBox="0 0 220 130" class="drone-svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                <path class="silhouette" d="M15 65 L75 62 L165 48 L205 58 L205 64 L165 60 L100 65 L165 70 L205 66 L205 72 L165 82 L75 68 Z"/>
+                <path class="silhouette" d="M40 65 L20 50 L20 80 Z"/>
+                <line class="dim" x1="20" y1="100" x2="205" y2="100"/>
+                <line class="dim" x1="20" y1="94" x2="20" y2="106"/>
+                <line class="dim" x1="205" y1="94" x2="205" y2="106"/>
+                <circle cx="190" cy="62" r="3" fill="currentColor" stroke="none"/>
+              </g>
+            </svg>
+            <span class="dim-label">8.4 m span / satcom</span>
+          </div>
+          <div class="card-stats">
+            <span>30 HRS<small>ENDURANCE</small></span>
+            <span>500 KM<small>RADIUS</small></span>
+            <span>SATCOM<small>DATALINK</small></span>
+          </div>
+          <div class="card-actions">
+            <a class="know-more-btn" href="product.html?id=phantom-isr">Know more <i>→</i></a>
+            
+          </div>
+        </article>
+
+        <article class="drone-card" data-drone="sentinel">
+          <div class="card-top"><small class="status">IN DEVELOPMENT</small></div>
+          <p class="role">Vertical surveillance</p>
+          <h3>SENTINEL&nbsp;VTOL</h3>
+          <div class="drone-art">
+            <svg viewBox="0 0 220 130" class="drone-svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                <path class="silhouette" d="M100 30 L120 30 L120 90 L138 110 L110 110 L110 95 L82 95 L82 110 L100 110 L82 90 L100 30 Z"/>
+                <line class="silhouette" x1="75" y1="50" x2="145" y2="50"/>
+                <circle class="rotor" cx="80" cy="50" r="9"/>
+                <circle class="rotor" cx="140" cy="50" r="9"/>
+                <line class="dim" x1="60" y1="115" x2="160" y2="115"/>
+                <line class="dim" x1="60" y1="109" x2="60" y2="121"/>
+                <line class="dim" x1="160" y1="109" x2="160" y2="121"/>
+              </g>
+            </svg>
+            <span class="dim-label">vertical launch</span>
+          </div>
+          <div class="card-stats">
+            <span>12 HRS<small>ENDURANCE</small></span>
+            <span>VTOL<small>LAUNCH</small></span>
+            <span>AI<small>TRACKING</small></span>
+          </div>
+          <div class="card-actions">
+            <a class="know-more-btn" href="product.html?id=sentinel-vtol">Know more <i>→</i></a>
+            
+          </div>
+        </article>
+
+        <article class="drone-card" data-drone="orbiter">
+          <div class="card-top"><small class="status">IN DEVELOPMENT</small></div>
+          <p class="role">Maritime monitoring</p>
+          <h3>ORBITER&#8209;S</h3>
+          <div class="drone-art">
+            <svg viewBox="0 0 220 130" class="drone-svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                <path class="silhouette" d="M55 65 L90 62 L150 55 L180 60 L180 65 L150 62 L115 65 L150 68 L180 70 L180 75 L150 70 L90 68 Z"/>
+                <path class="silhouette" d="M55 65 L45 58 L45 72 Z"/>
+                <ellipse class="silhouette" cx="170" cy="40" rx="22" ry="9" transform="rotate(-8 170 40)"/>
+                <line class="dim" x1="45" y1="95" x2="180" y2="95"/>
+                <line class="dim" x1="45" y1="89" x2="45" y2="101"/>
+                <line class="dim" x1="180" y1="89" x2="180" y2="101"/>
+              </g>
+            </svg>
+            <span class="dim-label">AESA radar pod</span>
+          </div>
+          <div class="card-stats">
+            <span>22 HRS<small>ENDURANCE</small></span>
+            <span>360 KM<small>RADIUS</small></span>
+            <span>AESA<small>RADAR</small></span>
+          </div>
+          <div class="card-actions">
+            <a class="know-more-btn" href="product.html?id=orbiter-s">Know more <i>→</i></a>
+           
+          </div>
+        </article>
+
+        <article class="drone-card" data-drone="strike-eye">
+          <div class="card-top"><small class="status">IN DEVELOPMENT</small></div>
+          <p class="role">Rapid observation</p>
+          <h3>STRIKE&#8209;EYE</h3>
+          <div class="drone-art">
+            <svg viewBox="0 0 220 130" class="drone-svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                <line class="silhouette" x1="70" y1="65" x2="150" y2="65"/>
+                <line class="silhouette" x1="110" y1="45" x2="110" y2="85"/>
+                <circle cx="110" cy="65" r="6" fill="currentColor" stroke="none"/>
+                <circle class="rotor" cx="72" cy="45" r="10"/>
+                <circle class="rotor" cx="148" cy="45" r="10"/>
+                <circle class="rotor" cx="72" cy="85" r="10"/>
+                <circle class="rotor" cx="148" cy="85" r="10"/>
+                <line class="silhouette" x1="72" y1="45" x2="70" y2="65"/>
+                <line class="silhouette" x1="148" y1="45" x2="150" y2="65"/>
+                <line class="silhouette" x1="72" y1="85" x2="70" y2="65"/>
+                <line class="silhouette" x1="148" y1="85" x2="150" y2="65"/>
+                <path class="dim" d="M105 100 a30 30 0 1 1 30 -10" />
+              </g>
+            </svg>
+            <span class="dim-label">live telemetry</span>
+          </div>
+          <div class="card-stats">
+            <span>08 HRS<small>ENDURANCE</small></span>
+            <span>160 KM<small>RADIUS</small></span>
+            <span>LIVE<small>TELEMETRY</small></span>
+          </div>
+          <div class="card-actions">
+            <a class="know-more-btn" href="product.html?id=strike-eye">Know more <i>→</i></a>
+            
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  
+<section class="capability-section" id="capability">
+  <p class="kicker">About Us</p>
+  <h2>Who are we?</h2>
+  <p class="about-lead">At PiCraft, we engineer advanced technologies at the intersection of robotics, additive manufacturing, and defence innovation. What began as a mission to democratise 3D printing has evolved into a focused R&amp;D initiative building next-generation systems for strategic and industrial applications. Founded in 2020, we specialise in high-performance robotic platforms, autonomous systems, and rapid prototyping solutions built to be mission-ready.</p>
+
+  <h3 class="about-subhead">Why choose us</h3>
+  <div class="capability-grid">
+    <article class="capability-card"><span></span><h3>Indigenous engineering</h3><p>We design and build systems in-house for tighter control over performance, security and customization — enabling rapid iteration aligned with mission-specific requirements.</p></article>
+    <article class="capability-card"><span></span><h3>Prototype to deployment</h3><p>Our additive-manufacturing background accelerates design cycles, from concept validation to functional prototypes and field-ready systems, cutting development timelines.</p></article>
+    <article class="capability-card"><span></span><h3>Defence-oriented design</h3><p>Every system is engineered for real-world constraints: robustness, modularity and operational reliability. We prioritise solutions that are deployable, not just demonstrable.</p></article>
+    <article class="capability-card"><span></span><h3>Integrated systems expertise</h3><p>We work at the intersection of robotics, embedded systems and mechanical design, delivering cohesive end-to-end solutions rather than isolated components.</p></article>
+  </div>
+</section>
+
+    <section class="contact-section" id="contact">
+      <p class="kicker">Start a conversation</p>
+      <h2>Build the next<br>capable system.</h2>
+      <button type="button" class="contact-link" data-open-contact>Get in touch ↗</button>
+    </section>
+  </main>
+
+  <footer>
+    <span>PICRAFT®</span>
+    <span>Advanced aerospace systems.</span>
+    <span>© 2026 Picraft</span>
+  </footer>
+
+  <!-- CONTACT MODAL -->
+  <div class="modal-overlay" data-contact-modal hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+      <button type="button" class="modal-close" data-close-contact aria-label="Close contact form">✕</button>
+      <p class="kicker">Mission enquiry</p>
+      <h3 id="contact-modal-title">Let's talk systems.</h3>
+      <p class="modal-sub" data-platform-line>Tell us about your requirement and we'll get back within one business day.</p>
+
+      <form data-contact-form>
+        <div class="form-row">
+          <label>
+            <span>Full name</span>
+            <input type="text" name="name" required placeholder="Jane Doe">
+          </label>
+          <label>
+            <span>Organisation</span>
+            <input type="text" name="org" placeholder="Optional">
+          </label>
+        </div>
+        <div class="form-row">
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required placeholder="you@organisation.com">
+          </label>
+          <label>
+            <span>Phone</span>
+            <input type="tel" name="phone" placeholder="Optional">
+          </label>
+        </div>
+        <label class="full">
+          <span>Platform of interest</span>
+          <select name="platform">
+            <option value="General enquiry">General enquiry</option>
+            <option value="SKYHAWK-X">SKYHAWK-X</option>
+            <option value="RAVEN MK-II">RAVEN MK-II</option>
+            <option value="PHANTOM ISR">PHANTOM ISR</option>
+            <option value="SENTINEL VTOL">SENTINEL VTOL</option>
+            <option value="ORBITER-S">ORBITER-S</option>
+            <option value="STRIKE-EYE">STRIKE-EYE</option>
+          </select>
+        </label>
+        <label class="full">
+          <span>Message</span>
+          <textarea name="message" rows="4" placeholder="Tell us about your mission requirement..." required></textarea>
+        </label>
+
+        <div class="form-foot">
+           <p class="form-note">Submitting opens your email client with this enquiry pre-filled to <b>picraft@3d.in</b>.<br> Contact Us <b> +91 8789139682.</b></p>
+          <button type="submit" class="solid-btn">Send enquiry ↗</button>
+        </div>
+      </form>
+
+      <p class="modal-success" data-form-success hidden>Thanks — your email client should now be open with the enquiry ready to send.</p>
+    </div>
+  </div>
+  <script src="../js/script.js"></script>
+</body>
+</html>
